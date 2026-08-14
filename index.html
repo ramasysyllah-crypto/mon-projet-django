@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#dc2626">
+    <title>ROYAL Quincaillerie - Matériaux, Pièces, Peinture & Électronique | Ambatondrazaka</title>
+    <meta name="description" content="ROYAL Quincaillerie : matériaux de construction, pièces détachées, peinture et électronique à Ambatondrazaka, Amparafaravola, Ambaiboa et Bejofo. Devis rapide par WhatsApp.">
+    <meta name="keywords" content="quincaillerie Madagascar, matériaux construction Ambatondrazaka, peinture, pièces détachées, électronique, Amparafaravola, Ambaiboa, Bejofo">
+    <link rel="canonical" href="https://www.royal-quincaillerie.mg/index.html">
+    <link rel="manifest" href="/static/site.webmanifest">
+
+    <!-- Réseaux sociaux (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ROYAL Quincaillerie - Ambatondrazaka">
+    <meta property="og:description" content="Matériaux de construction, pièces détachées, peinture et électronique. 4 magasins près de chez vous.">
+    <meta property="og:image" content="/static/votre-logo.png">
+    <meta property="og:locale" content="fr_MG">
+    <meta property="og:url" content="https://www.royal-quincaillerie.mg/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ROYAL Quincaillerie - Ambatondrazaka">
+    <meta name="twitter:description" content="Matériaux, pièces, peinture et électronique dans 4 magasins.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="apple-touch-icon" href="/static/favicon.svg">
+
+    <!-- Typographie de marque -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Données structurées : aide Google à afficher ROYAL comme commerce local -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HardwareStore",
+        "name": "ROYAL Quincaillerie",
+        "slogan": "Satriko fona ho tantsa",
+        "telephone": ["+261342822996", "+261345042209"],
+        "priceRange": "$$",
+        "areaServed": ["Ambatondrazaka", "Amparafaravola", "Ambaiboa", "Bejofo"],
+        "location": [
+            { "@type": "Place", "name": "ROYAL Ambatondrazaka", "address": { "@type": "PostalAddress", "addressLocality": "Ambatondrazaka", "addressCountry": "MG" } },
+            { "@type": "Place", "name": "ROYAL Amparafaravola", "address": { "@type": "PostalAddress", "addressLocality": "Amparafaravola", "addressCountry": "MG" } },
+            { "@type": "Place", "name": "ROYAL Ambaiboa", "address": { "@type": "PostalAddress", "addressLocality": "Ambaiboa", "addressCountry": "MG" } },
+            { "@type": "Place", "name": "ROYAL Bejofo", "address": { "@type": "PostalAddress", "addressLocality": "Bejofo", "addressCountry": "MG" } }
+        ],
+        "openingHours": "Mo-Sa"
+    }
+    </script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        h1, h2, h3, h4, .hero-title, .section-title, .cat-card-title, .logo-text h1 { font-family: 'Poppins', 'Segoe UI', sans-serif; }
+
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+        .reveal.is-visible { opacity: 1; transform: translateY(0); }
+        @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #dc2626;
+            --secondary-hover: #b91c1c;
+            --accent: #f59e0b;
+            --dark: #111827;
+            --gray-bg: #f8fafc;
+            --gray-border: #e2e8f0;
+            --white: #ffffff;
+            --shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        html { scroll-behavior: smooth; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+        body { background-color: var(--gray-bg); color: var(--dark); line-height: 1.6; overflow-x: hidden; }
+        a { text-decoration: none; color: inherit; }
+
+        /* BANNIÈRE SUPÉRIEURE (TOP BAR) */
+        .top-promo-bar {
+            background-color: var(--secondary);
+            color: var(--white);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.4rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-promo-bar .promo-text { display: flex; align-items: center; gap: 0.5rem; }
+        .top-promo-bar .top-socials { display: flex; gap: 1rem; }
+        .top-promo-bar .top-socials a:hover { opacity: 0.8; }
+
+        /* MAIN HEADER */
+        header.main-header {
+            background: var(--white);
+            padding: 1rem 2rem;
+            border-bottom: 1px solid var(--gray-border);
+        }
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        /* LOGO AVEC VOTRE-LOGO.PNG */
+        .brand-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+        .logo-img {
+            height: 55px;
+            width: auto;
+            object-fit: contain;
+        }
+        .logo-text h1 { font-size: 1.5rem; color: var(--dark); font-weight: 800; line-height: 1; letter-spacing: 1px; }
+        .logo-text span { color: var(--secondary); }
+        .logo-text p { font-size: 0.75rem; color: #6b7280; font-weight: 500; margin-top: 2px; }
+
+        /* BARRE DE RECHERCHE */
+        .search-container { flex: 1; max-width: 550px; position: relative; }
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1.5px solid var(--gray-border);
+            border-radius: 30px;
+            overflow: hidden;
+            background: #fff;
+            transition: border-color 0.2s;
+        }
+        .search-box:focus-within { border-color: var(--secondary); }
+        .search-box input {
+            border: none;
+            padding: 0.75rem 1.25rem;
+            width: 100%;
+            outline: none;
+            font-size: 0.9rem;
+        }
+        .search-btn {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.4rem;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.2s;
+        }
+        .search-btn:hover { background: var(--secondary-hover); }
+
+        /* ICÔNES UTILISATEUR */
+        .header-actions { display: flex; align-items: center; gap: 1.5rem; }
+        .action-item { display: flex; flex-direction: column; align-items: center; font-size: 0.75rem; color: #4b5563; font-weight: 600; cursor: pointer; }
+        .action-item i { font-size: 1.3rem; margin-bottom: 0.2rem; color: var(--dark); }
+        .action-item:hover { color: var(--secondary); }
+
+        /* BARRE DE NAVIGATION (MENU RAYONS) */
+        .nav-bar {
+            background: var(--white);
+            border-bottom: 1px solid var(--gray-border);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 0 2rem;
+        }
+
+        /* BOUTON TOUS NOS RAYONS */
+        .rayons-dropdown { position: relative; }
+        .btn-rayons {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 0.85rem 1.5rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .btn-rayons:hover { background: var(--secondary-hover); }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 260px;
+            background: var(--white);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            border-radius: 0 0 8px 8px;
+            overflow: hidden;
+            z-index: 1000;
+        }
+        .rayons-dropdown:hover .dropdown-content { display: block; }
+        .dropdown-content a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.9rem 1.25rem;
+            color: var(--dark);
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-bottom: 1px solid #f1f5f9;
+            transition: background 0.2s;
+        }
+        .dropdown-content a:hover { background: #fef2f2; color: var(--secondary); }
+
+        /* LIENS MENU */
+        .main-menu { display: flex; gap: 2rem; list-style: none; }
+        .main-menu a {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--dark);
+            padding: 0.85rem 0;
+            display: inline-block;
+            transition: color 0.2s;
+        }
+        .main-menu a:hover, .main-menu a.active { color: var(--secondary); }
+
+        /* HERO BANNER AVEC FOND TSENA.JPG */
+        .hero-banner {
+            background: linear-gradient(rgba(17, 24, 39, 0.75), rgba(17, 24, 39, 0.85)), url('/static/tsena.jpg') center/cover no-repeat;
+            color: var(--white);
+            padding: 5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            z-index: 2;
+            position: relative;
+        }
+        .hero-badge {
+            background: rgba(220, 38, 38, 0.3);
+            color: #fca5a5;
+            border: 1px solid #ef4444;
+            padding: 0.35rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            max-width: 850px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .hero-title span { color: var(--secondary); }
+        .hero-subtitle { font-size: 1.2rem; color: #e2e8f0; margin-bottom: 2rem; }
+        .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+        .btn-cta {
+            background: var(--secondary);
+            color: white;
+            padding: 0.9rem 2.2rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .btn-cta:hover { background: var(--secondary-hover); transform: translateY(-2px); }
+        .btn-whatsapp-hero {
+            background: #25D366;
+            color: white;
+            padding: 0.9rem 2.2rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s;
+        }
+        .btn-whatsapp-hero:hover { background: #1eb954; transform: translateY(-2px); }
+
+        /* ENGAGEMENTS */
+        .trust-bar {
+            background: var(--white);
+            padding: 1.8rem 2rem;
+            border-bottom: 1px solid var(--gray-border);
+            box-shadow: var(--shadow);
+        }
+        .trust-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+        .trust-item { display: flex; align-items: center; gap: 1rem; }
+        .trust-item i { font-size: 2rem; color: var(--secondary); }
+        .trust-item h4 { font-size: 0.95rem; font-weight: 700; color: var(--dark); }
+        .trust-item p { font-size: 0.8rem; color: #6b7280; }
+
+        /* SECTION À PROPOS DE ROYAL (RÉINTÉGRÉE) */
+        .about-section {
+            background: var(--white);
+            padding: 4rem 2rem;
+            border-bottom: 1px solid var(--gray-border);
+        }
+        .about-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .about-text h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 1.2rem;
+        }
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #4b5563;
+            text-align: justify;
+            font-size: 1rem;
+        }
+        .siege-caption {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .siege-caption::before {
+            content: '\f3c5';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--secondary);
+        }
+        .about-image img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* VOS 4 CATEGORIES */
+        .section-wrapper { max-width: 1280px; margin: 3.5rem auto; padding: 0 2rem; }
+        .section-header { margin-bottom: 2rem; }
+        .section-tag { color: var(--secondary); font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+        .section-title { font-size: 1.8rem; font-weight: 900; color: var(--dark); text-transform: uppercase; }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .cat-card {
+            background: var(--white);
+            border-radius: 12px;
+            border: 1px solid var(--gray-border);
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 230px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+        .cat-card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.08); border-color: var(--secondary); }
+
+        /* EFFET AU SURVOL : la vidéo/image du produit apparaît en fondu */
+        .cat-card-media {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+            opacity: 0;
+            transform: scale(1.12);
+            transition: opacity 0.5s ease, transform 0.7s ease;
+        }
+        .cat-card:hover .cat-card-media,
+        .cat-card.is-touched .cat-card-media { opacity: 1; transform: scale(1); }
+        .cat-card::after {
+            /* voile sombre pour garder le texte lisible une fois la vidéo visible */
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(17, 24, 39, 0.55);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: -1;
+        }
+        .cat-card:hover::after,
+        .cat-card.is-touched::after { opacity: 1; }
+        .cat-card-icon, .cat-card-title, .cat-btn-link { transition: color 0.35s ease, background 0.35s ease; }
+        .cat-card:hover .cat-card-icon, .cat-card:hover .cat-card-title,
+        .cat-card.is-touched .cat-card-icon, .cat-card.is-touched .cat-card-title { color: #ffffff; }
+        .cat-card:hover .cat-card-icon,
+        .cat-card.is-touched .cat-card-icon { background: rgba(255,255,255,0.18); backdrop-filter: blur(2px); }
+
+        .cat-card-icon { font-size: 2.8rem; color: var(--secondary); margin-bottom: 1rem; }
+        .cat-card-title { font-size: 1.3rem; font-weight: 800; color: var(--dark); margin-bottom: 0.5rem; }
+        .cat-btn-link {
+            background: var(--dark);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            width: fit-content;
+            transition: background 0.2s;
+            position: relative;
+        }
+        .cat-card:hover .cat-btn-link { background: var(--secondary); }
+        @media (prefers-reduced-motion: reduce) {
+            .cat-card-media { transition: opacity 0.2s ease; transform: none !important; }
+        }
+
+        /* GOOGLE MAPS - VOS 4 MAGASINS */
+        .maps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.5rem;
+        }
+        .map-card {
+            background: var(--white);
+            border-radius: 12px;
+            border: 1px solid var(--gray-border);
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            transition: transform 0.3s;
+        }
+        .map-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+        .map-card iframe { width: 100%; height: 200px; border: none; }
+        .map-card-info { padding: 1.2rem; }
+        .map-card-info h4 { color: var(--primary); font-size: 1.1rem; font-weight: 800; margin-bottom: 0.3rem; }
+        .map-card-info p { font-size: 0.85rem; color: #6b7280; margin-bottom: 1rem; }
+        .map-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--secondary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transition: background 0.2s;
+        }
+        .map-btn:hover { background: var(--secondary-hover); }
+
+        /* BOUTON FLOTTANT WHATSAPP (EXACTEMENT COMME AVANT) */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 2000;
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        /* FOOTER */
+        footer { background: #0f172a; color: #94a3b8; padding-top: 3.5rem; padding-bottom: 2rem; }
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 2.5rem;
+        }
+        .footer-col h4 { color: white; font-size: 1.1rem; font-weight: 700; margin-bottom: 1.2rem; }
+        .footer-col p { font-size: 0.88rem; margin-bottom: 0.6rem; }
+        .footer-col a:hover { color: white; }
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 2.5rem auto 0;
+            padding: 1.5rem 2rem 0;
+            border-top: 1px solid #1e293b;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 900px) {
+            .about-content { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .header-container { flex-direction: column; gap: 1rem; }
+            .search-container { width: 100%; }
+            .nav-container { flex-direction: column; padding: 0.5rem 1rem; gap: 0.5rem; }
+            .main-menu { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+            .hero-title { font-size: 2rem; }
+            .top-promo-bar { flex-direction: column; text-align: center; gap: 0.4rem; }
+            .whatsapp-float { display: none; }
+            body { padding-bottom: 56px; }
+        }
+
+        /* BARRE DE CONTACT FIXE MOBILE */
+        .mobile-contact-bar { display: none; }
+        @media (max-width: 768px) {
+            .mobile-contact-bar {
+                display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 1999;
+                background: var(--dark); box-shadow: 0 -4px 15px rgba(0,0,0,0.15);
+            }
+            .mobile-contact-bar a {
+                flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+                color: #fff; font-weight: 700; font-size: 0.9rem; padding: 0.9rem 0.5rem;
+            }
+            .mobile-contact-bar a:first-child { background: var(--secondary); }
+            .mobile-contact-bar a:last-child { background: #25D366; }
+        }
+
+        /* Rafraîchissement visuel : contraste, profondeur et lisibilité */
+        body { background: #f5f7fb; }
+        .top-promo-bar {
+            background: linear-gradient(90deg, #b91c1c, #e11d48);
+            padding: .55rem clamp(1rem, 4vw, 2rem);
+        }
+        header.main-header { padding: 1rem clamp(1rem, 4vw, 2rem); }
+        .brand-logo { transition: transform .2s ease; }
+        .brand-logo:hover { transform: translateY(-1px); }
+        .logo-img { height: 62px; filter: drop-shadow(0 5px 10px rgba(15, 23, 42, .12)); }
+        .search-box { box-shadow: 0 4px 16px rgba(15, 23, 42, .07); }
+        .search-box:focus-within { box-shadow: 0 0 0 4px rgba(220, 38, 38, .12); }
+        .nav-bar { box-shadow: 0 6px 20px rgba(15, 23, 42, .05); }
+        .hero-banner {
+            min-height: 510px;
+            display: grid;
+            align-items: center;
+            background-image: linear-gradient(105deg, rgba(8, 15, 31, .94) 0%, rgba(8, 15, 31, .80) 45%, rgba(8, 15, 31, .35) 100%), url('/static/tsena.jpg');
+        }
+        .hero-banner::after {
+            content: '';
+            position: absolute;
+            width: 32rem;
+            height: 32rem;
+            border-radius: 50%;
+            right: -11rem;
+            bottom: -17rem;
+            background: rgba(220, 38, 38, .28);
+            filter: blur(4px);
+        }
+        .hero-container { max-width: 1180px; }
+        .hero-badge { background: rgba(220, 38, 38, .22); backdrop-filter: blur(8px); }
+        .hero-title { font-size: clamp(2.35rem, 5vw, 4.4rem); max-width: 760px; text-wrap: balance; }
+        .hero-subtitle { max-width: 630px; font-size: clamp(1rem, 2vw, 1.2rem); }
+        .btn-cta, .btn-whatsapp-hero { border-radius: 999px; box-shadow: 0 8px 22px rgba(0, 0, 0, .2); }
+        .btn-cta:focus-visible, .btn-whatsapp-hero:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .trust-bar { position: relative; z-index: 3; margin: -2.25rem auto 0; max-width: 1180px; border-radius: 16px; padding: 1.55rem 2rem; }
+        .trust-item { padding: .35rem; }
+        .trust-item i { display: grid; place-items: center; flex: 0 0 48px; height: 48px; border-radius: 14px; background: #fef2f2; font-size: 1.25rem; }
+        .about-section { margin-top: 3.5rem; border-top: 1px solid var(--gray-border); }
+        .about-image { position: relative; }
+        .about-image::before { content: ''; position: absolute; width: 72%; height: 78%; right: -1rem; bottom: -1rem; border-radius: 14px; background: #fee2e2; z-index: 0; }
+        .about-image img { position: relative; z-index: 1; }
+        /* Cadrage dédié à la photo du siège : privilégie les façades du magasin. */
+        #siege .about-image { padding: 8px; border: 1px solid #e5e7eb; border-radius: 18px; background: #fff; box-shadow: 0 18px 38px rgba(15, 23, 42, .14); overflow: hidden; }
+        #siege .about-image::before { right: -1.25rem; bottom: -1.25rem; }
+        #siege .about-image img { display: block; height: 420px; max-height: none; border-radius: 10px; object-position: center 24%; }
+        .section-wrapper { margin-top: 5rem; margin-bottom: 5rem; }
+        .section-header { max-width: 680px; }
+        .section-title { font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.2; text-wrap: balance; }
+        .cat-card { min-height: 250px; height: auto; border-radius: 16px; padding: 1.8rem; overflow: hidden; position: relative; }
+        .cat-card::before { content: ''; position: absolute; width: 130px; height: 130px; right: -45px; top: -45px; border-radius: 50%; background: #fef2f2; transition: transform .35s ease, background .35s ease, opacity .3s ease; z-index: -1; }
+        .cat-card:hover::before, .cat-card.is-touched::before { opacity: 0; }
+        .cat-card > * { position: relative; z-index: 1; }
+        .cat-card > .cat-card-media { position: absolute; z-index: -2; }
+        .cat-card:hover::before { transform: scale(1.35); background: #fee2e2; }
+        .cat-card-icon { display: grid; place-items: center; width: 58px; height: 58px; margin-bottom: 1.2rem; border-radius: 16px; background: #fff1f2; font-size: 1.6rem; }
+        .cat-btn-link { border-radius: 999px; }
+        .map-card { border-radius: 16px; }
+        .map-card iframe { transition: transform .35s ease; }
+        .map-card:hover iframe { transform: scale(1.03); }
+        .map-card-info { padding: 1.35rem; }
+        .map-btn { border-radius: 999px; }
+        .whatsapp-float { border: 4px solid #fff; box-shadow: 0 8px 24px rgba(22, 163, 74, .35); }
+        @media (max-width: 768px) {
+            .hero-banner { min-height: 460px; padding: 4rem 1.25rem; background-image: linear-gradient(rgba(8, 15, 31, .88), rgba(8, 15, 31, .77)), url('/static/tsena.jpg'); }
+            .hero-buttons { width: 100%; }
+            .hero-buttons a { justify-content: center; width: 100%; }
+            .trust-bar { margin: 0; border-radius: 0; }
+            .trust-grid { gap: .8rem; }
+            .section-wrapper { margin-top: 3.5rem; margin-bottom: 3.5rem; padding: 0 1.25rem; }
+            .about-section { margin-top: 0; padding: 3.5rem 1.25rem; }
+            .about-image::before { right: -.45rem; bottom: -.45rem; }
+            #siege .about-image { padding: 5px; }
+            #siege .about-image img { height: 280px; object-position: center 22%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. BANNIÈRE SUPÉRIEURE -->
+    <div class="top-promo-bar">
+        <div class="promo-text">
+            <span><strong>ROYAL QUINCAILLERIE :</strong> Ambatondrazaka - Amparafaravola - Ambaiboa - Bejofo</span>
+        </div>
+        <div class="top-socials">
+            <a href="tel:+261342822996"><i class="fas fa-phone"></i> +261 34 28 229 96</a>
+            <a href="https://wa.me/261342822996?text=Bonjour%20ROYAL%2C%20je%20souhaite%20des%20informations." target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- 2. EN-TÊTE AVEC VOTRE-LOGO -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="/static/votre-logo.png" alt="ROYAL Logo" class="logo-img" onerror="this.onerror=null;this.src='/static/favicon.svg';">
+                <div class="logo-text">
+                    <h1>R<span>OYAL</span></h1>
+                    <p>"Satriko fona ho tantsa"</p>
+                </div>
+            </a>
+
+            <!-- Actions -->
+            <div class="header-actions">
+                <a href="https://wa.me/261342822996?text=Bonjour%20ROYAL%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" class="action-item">
+                    <i class="fab fa-whatsapp" style="color:#25D366; font-size:1.5rem;"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. BARRE DE NAVIGATION -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <!-- Bouton TOUS NOS RAYONS (4 catégories d'origine) -->
+            <div class="rayons-dropdown">
+                <button class="btn-rayons">
+                    <i class="fas fa-bars"></i> TOUS NOS RAYONS <i class="fas fa-chevron-down" style="font-size:0.7rem; margin-left:auto;"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="pieces.html"><i class="fas fa-cogs"></i> Pièces</a>
+                    <a href="peinture.html"><i class="fas fa-paint-roller"></i> Peinture</a>
+                    <a href="materiaux.html"><i class="fas fa-cubes"></i> Matériaux de construction</a>
+                    <a href="electronique.html"><i class="fas fa-bolt"></i> Électronique</a>
+                </div>
+            </div>
+
+            <!-- Liens principaux -->
+            <ul class="main-menu">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="pieces.html">Pièces</a></li>
+                <li><a href="peinture.html">Peinture</a></li>
+                <li><a href="materiaux.html">Matériaux</a></li>
+                <li><a href="electronique.html">Électronique</a></li>
+                <li><a href="#magasins">Nos magasins</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 4. HERO BANNER AVEC FOND TSENA.JPG ET SLOGAN -->
+    <section class="hero-banner">
+        <div class="hero-container">
+            <span class="hero-badge">ROYAL QUINCAILLERIE MADAGASCAR</span>
+            <h2 class="hero-title">"<span>SATRIKO FONA</span> HO TANTSA"</h2>
+            <p class="hero-subtitle">Votre quincaillerie de confiance pour tous vos besoins en matériaux, pièces et outillage.</p>
+            <div class="hero-buttons">
+                <a href="#rayons" class="btn-cta">
+                    VOIR NOS PRODUITS <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/261342822996?text=Bonjour%20ROYAL%2C%20je%20souhaite%20un%20devis." target="_blank" class="btn-whatsapp-hero">
+                    <i class="fab fa-whatsapp"></i> NOUS CONTACTER
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BARRE DE CONFIANCE -->
+    <div class="trust-bar">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <i class="fas fa-tags"></i>
+                <div>
+                    <h4>Prix Abordable</h4>
+                    <p>Tarifs transparents & compétitifs</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-truck-fast"></i>
+                <div>
+                    <h4>Livraison Rapide</h4>
+                    <p>Ambatondrazaka & toute la région</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-award"></i>
+                <div>
+                    <h4>Qualité Garantie</h4>
+                    <p>Produits certifiés & fiables</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h4>Ouvert 6j/7</h4>
+                    <p>Du Lundi au Samedi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. SECTION À PROPOS DE ROYAL (RÉINTÉGRÉE) -->
+    <section class="about-section reveal" id="apropos">
+        <div class="about-container">
+            <div class="section-header" style="text-align: center; margin-bottom: 2.5rem;">
+                <span class="section-tag">Qui sommes-nous ?</span>
+                <h2 class="section-title">À PROPOS DE ROYAL</h2>
+                <p style="color: #6b7280; font-size: 0.95rem;">Une entreprise familiale au service de vos projets depuis des années</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Excellence et Qualité</h3>
+                    <p>La quincaillerie <strong>ROYAL</strong> est votre référence pour tous vos besoins en matériaux de construction, pièces détachées, peinture et équipements électroniques.</p>
+                    <p>Nous sommes présents à <strong>Ambaiboa, Amparafaravola, Ambatondrazaka et Bejofo</strong> pour mieux vous servir au plus proche de vos chantiers.</p>
+                    <p>Notre engagement : vous offrir des produits de qualité aux meilleurs prix, avec un service client exceptionnel et des conseils d'experts.</p>
+                    <p><em>"Satriko fona ho tantsa"</em> - Notre devise reflète notre engagement envers l'excellence et la satisfaction de nos clients.</p>
+                </div>
+                <div class="about-image">
+                    <img src="/static/image.png" alt="ROYAL - Quincaillerie et vente de pièces détachées" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. VOS 4 CATEGORIES EXACTES -->
+    <section class="section-wrapper reveal" id="rayons">
+        <div class="section-header">
+            <span class="section-tag">Achetez par catégorie</span>
+            <h3 class="section-title">NOS 4 RAYONS EN STOCK</h3>
+        </div>
+
+        <div class="categories-grid">
+            <!-- Catégorie 1 -->
+            <div class="cat-card">
+                <img class="cat-card-media" src="media/pieces.jpg" alt="Pièces détachées Royal" loading="lazy">
+                <div>
+                    <div class="cat-card-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                    <h4 class="cat-card-title">Pièces</h4>
+                </div>
+                <a href="pieces.html" class="cat-btn-link">Voir les produits <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Catégorie 2 -->
+            <div class="cat-card">
+                <img class="cat-card-media" src="media/peinture.jpg" alt="Peinture Royal Ambaiboho" loading="lazy">
+                <div>
+                    <div class="cat-card-icon"><i class="fas fa-paint-roller"></i></div>
+                    <h4 class="cat-card-title">Peinture</h4>
+                </div>
+                <a href="peinture.html" class="cat-btn-link">Voir les produits <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Catégorie 3 -->
+            <div class="cat-card">
+                <img class="cat-card-media" src="media/materiaux.jpg" alt="Matériaux de construction Royal" loading="lazy">
+                <div>
+                    <div class="cat-card-icon"><i class="fas fa-building-shield"></i></div>
+                    <h4 class="cat-card-title">Matériaux de construction</h4>
+                </div>
+                <a href="materiaux.html" class="cat-btn-link">Voir les produits <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Catégorie 4 -->
+            <div class="cat-card">
+                <img class="cat-card-media" src="media/electronique.jpg" alt="Électronique Royal" loading="lazy">
+                <div>
+                    <div class="cat-card-icon"><i class="fas fa-plug-circle-bolt"></i></div>
+                    <h4 class="cat-card-title">Électronique</h4>
+                </div>
+                <a href="electronique.html" class="cat-btn-link">Voir les produits <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. NOS 4 MAGASINS AVEC GOOGLE MAPS -->
+    <section class="section-wrapper reveal" id="magasins">
+        <div class="section-header">
+            <span class="section-tag">Nos points de vente</span>
+            <h3 class="section-title">RETROUVEZ-NOUS DANS NOS 4 MAGASINS</h3>
+        </div>
+
+        <div class="maps-grid">
+            <!-- Magasin 1 -->
+            <div class="map-card">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d519.8611606611324!2d48.42755650176411!3d-17.824525409683677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f667189d6d1895%3A0x3fea8f25cdc721d1!2sAmbatondrazaka!5e1!3m2!1sfr!2smg!4v1783691112859!5m2!1sfr!2smg" 
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div class="map-card-info">
+                    <h4>Ambatondrazaka</h4>
+                    <p>Centre-ville, Route principale</p>
+                    <a href="https://goo.gl/maps/Ambatondrazaka" target="_blank" class="map-btn">Y aller <i class="fas fa-location-arrow"></i></a>
+                </div>
+            </div>
+
+            <!-- Magasin 2 -->
+            <div class="map-card">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1291.678100490992!2d48.223273921963894!3d-17.587099750237766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f6493ea8c5ff6b%3A0x611bc65f083c79a!2sROYAL%20AMPARAFARAVOLA!5e1!3m2!1sfr!2smg!4v1783689257198!5m2!1sfr!2smg"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div class="map-card-info">
+                    <h4>Amparafaravola</h4>
+                    <p>Quartier commercial</p>
+                    <a href="https://goo.gl/maps/Amparafaravola" target="_blank" class="map-btn">Y aller <i class="fas fa-location-arrow"></i></a>
+                </div>
+            </div>
+
+            <!-- Magasin 3 -->
+            <div class="map-card">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d523.6455841619942!2d48.17757132813185!3d-17.758108532965718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f6511309f84aa1%3A0xcf06c3a86ab7d071!2sROYAL%20AMBAIBOHO!5e1!3m2!1sfr!2smg!4v1783690785654!5m2!1sfr!2smg" 
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div class="map-card-info">
+                    <h4>Ambaiboa</h4>
+                    <p>Près du marché</p>
+                    <a href="https://goo.gl/maps/Ambaiboa" target="_blank" class="map-btn">Y aller <i class="fas fa-location-arrow"></i></a>
+                </div>
+            </div>
+
+            <!-- Magasin 4 -->
+            <div class="map-card">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d543.0618930289113!2d48.21808892970948!3d-17.83692092626839!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f65779211d66d9%3A0x68905d3d101d793a!2sBejofo!5e1!3m2!1sfr!2smg!4v1783690943138!5m2!1sfr!2smg" 
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div class="map-card-info">
+                    <h4>Bejofo</h4>
+                    <p>Centre du village</p>
+                    <a href="https://goo.gl/maps/Bejofo" target="_blank" class="map-btn">Y aller <i class="fas fa-location-arrow"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION SIÈGE (photo de l'entreprise en bas de page) -->
+    <section class="section-wrapper reveal" id="siege">
+        <div class="section-header" style="text-align:center;">
+            <span class="section-tag">Notre entreprise</span>
+            <h3 class="section-title">VOICI NOTRE SIÈGE</h3>
+        </div>
+        <div class="about-image" style="max-width: 900px; margin: 0 auto;">
+            <img src="/static/siege-royal.jpg" alt="Siège de ROYAL Quincaillerie à Ambatondrazaka" onerror="this.src='/static/image.png'">
+        </div>
+    </section>
+
+    <!-- BARRE DE CONTACT FIXE MOBILE (appeler / whatsapp toujours visible) -->
+    <div class="mobile-contact-bar">
+        <a href="tel:+261342822996"><i class="fas fa-phone"></i> Appeler</a>
+        <a href="https://wa.me/261342822996?text=Bonjour%20ROYAL%2C%20je%20souhaite%20des%20informations." target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+
+    <!-- 9. BOUTON FLOTTANT WHATSAPP (EXACTEMENT COMME AVANT) -->
+    <a href="https://wa.me/261342822996?text=Bonjour%20ROYAL%2C%20je%20souhaite%20des%20informations%20sur%20vos%20produits"
+       target="_blank" class="whatsapp-float" aria-label="Contacter ROYAL sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- 10. FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>ROYAL Quincaillerie</h4>
+                <p>Ambatondrazaka - Amparafaravola - Ambaiboa - Bejofo</p>
+                <p style="margin-top:1rem; color:var(--accent); font-style:italic;">"Satriko fona ho tantsa"</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Nos Magasins</h4>
+                <p>Ambatondrazaka</p>
+                <p>Amparafaravola</p>
+                <p>Ambaiboa</p>
+                <p>Bejofo</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Direct & WhatsApp</h4>
+                <p><a href="tel:+261342822996">📞 +261 34 28 229 96</a></p>
+                <p><a href="tel:+261345042209">📞 +261 34 50 422 09</a></p>
+                <p><a href="https://wa.me/261342822996" target="_blank" style="color:#25D366;"><i class="fab fa-whatsapp"></i> Discuter sur WhatsApp</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ROYAL Quincaillerie. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script>
+        // Animation douce d'apparition des sections au scroll
+        if ('IntersectionObserver' in window) {
+            var revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15 });
+            document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+        } else {
+            document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+        }
+
+        // Effet "survol produit" : sur mobile (pas de souris), un tap révèle l'image
+        // du produit ; un second tap ailleurs la referme.
+        document.querySelectorAll('.cat-card').forEach(function (card) {
+            card.addEventListener('touchstart', function () {
+                document.querySelectorAll('.cat-card.is-touched').forEach(function (other) {
+                    if (other !== card) other.classList.remove('is-touched');
+                });
+                card.classList.toggle('is-touched');
+            }, { passive: true });
+        });
+    </script>
+
+</body>
+</html>
